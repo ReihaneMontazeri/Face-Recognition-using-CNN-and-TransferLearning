@@ -137,6 +137,3 @@ The second approach leveraged **MobileNetV2**, a lightweight CNN pre-trained on 
 * **TensorFlow/Keras** for deep learning frameworks.
 * **MTCNN** for face detection and preprocessing.
 
----
-
-Would you like me to also add **visuals (like confusion matrices, accuracy/F1 comparison plots, and sample predictions)** into the README to make it more professional for GitHub?
